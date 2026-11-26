@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Little World 💗</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #fff7fa;
+  color: #654b55;
+}
+
+header {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 15px #eacbd5;
+}
+
+header h1 {
+  color: #d783a2;
+  font-size: 30px;
+}
+
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: #9d7182;
+  text-decoration: none;
+  margin: 8px;
+  font-size: 14px;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(135deg,#ffe1eb,#fff8ed);
+}
+
+.hero h2 {
+  font-size: 38px;
+  color: #c76d91;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+button {
+  background: #d783a2;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+section {
+  padding: 55px 20px;
+  text-align: center;
+}
+
+h2 {
+  color: #c76d91;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  margin: 15px auto;
+  max-width: 450px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px #efdce3;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.photo {
+  background: #ffe1eb;
+  width: 140px;
+  height: 140px;
+  border-radius: 20px;
+  display: grid;
+  place-items: center;
+  font-size: 40px;
+}
+
+footer {
+  background: #f4d5df;
+  padding: 25px;
+  text-align: center;
+  color: #9d6179;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>My Little World 💗</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#music">Music</a>
+<a href="#dreams">Dreams</a>
+<a href="#gallery">Gallery</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h2>Welcome to My World ✨</h2>
+<p>Bu mening kichkina va sehrli dunyom 💕</p>
+<button onclick="document.getElementById('about').scrollIntoView()">
+Explore My World
+</button>
+</div>
+
+<section id="about">
+<h2>💗 About Me</h2>
+<div class="card">
+<p>Salom! Bu mening shaxsiy sahifam.</p>
+<p>Bu yerda mening hayotim, qiziqishlarim va orzularim jamlangan.</p>
+</div>
+</section>
+
+<section id="music">
+<h2>🎵 My Favorite Music</h2>
+<div class="card">
+<p>My favorite songs 🎧</p>
+<p>Music makes my soul happy 💕</p>
+</div>
+</section>
+
+<section id="dreams">
+<h2>✨ My Dreams</h2>
+<div class="card">
+<p>🌸 Katta orzular sari intilish</p>
+<p>🌍 Dunyo bo‘ylab sayohat qilish</p>
+<p>💫 Baxtli hayot qurish</p>
+</div>
+</section>
+
+<section id="gallery">
+<h2>📸 My Gallery</h2>
+<div class="gallery">
+<div class="photo">🌷</div>
+<div class="photo">🦋</div>
+<div class="photo">🌸</div>
+<div class="photo">💗</div>
+</div>
+</section>
+
+<section id="birthday">
+<h2>🎂 Birthday Countdown</h2>
+<div class="card">
+<p>My special day is coming! 💕</p>
+<h2 id="countdown">✨</h2>
+</div>
+</section>
+
+<section>
+<h2>💌 A Little Message</h2>
+<div class="card">
+<p>Always believe in yourself.</p>
+<p>Your dreams deserve to come true! 💗</p>
+</div>
+</section>
+
+<footer>
+<p>Made with love 💗</p>
+<p>© 2026 My Little World</p>
+</footer>
+
+<script>
+const birthday = new Date("2027-01-01T00:00:00");
+
+function updateCountdown() {
+  const now = new Date();
+  let days = Math.ceil((birthday - now) / 86400000);
+
+  document.getElementById("countdown").innerText =
+    days >= 0 ? days + " days left 💗" : "Happy Birthday! 🎂";
+}
+
+updateCountdown();
+</script>
+
+</body>
+</html>
